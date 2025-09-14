@@ -1,0 +1,30 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    int x1, y1, x2, y2;
+
+    // Exemplo com Torre
+    x1 = 0; y1 = 0; x2 = 0; y2 = 5;
+    if (x1 == x2 || y1 == y2) 
+        printf("Movimento da Torre: Valido\n");
+    else 
+        printf("Movimento da Torre: Invalido\n");
+
+    // Exemplo com Bispo
+    x1 = 2; y1 = 0; x2 = 5; y2 = 3;
+    if (abs(x1 - x2) == abs(y1 - y2)) 
+        printf("Movimento do Bispo: Valido\n");
+    else 
+        printf("Movimento do Bispo: Invalido\n");
+
+    // Exemplo com Cavalo
+    x1 = 4; y1 = 4; x2 = 6; y2 = 5;
+    if ((abs(x1 - x2) == 2 && abs(y1 - y2) == 1) ||
+        (abs(x1 - x2) == 1 && abs(y1 - y2) == 2)) 
+        printf("Movimento do Cavalo: Valido\n");
+    else 
+        printf("Movimento do Cavalo: Invalido\n");
+
+    return 0;
+}
